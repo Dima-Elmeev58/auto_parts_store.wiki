@@ -37,4 +37,4 @@
 
 ![image](https://github.com/user-attachments/assets/bfd56a83-6eaa-4e31-8857-bc8501d7f225)
 
-Рис.3 
+Рис.3 Панель администратора
