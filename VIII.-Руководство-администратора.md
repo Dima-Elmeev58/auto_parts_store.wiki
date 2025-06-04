@@ -32,4 +32,5 @@
 Авторизация администратора производится по "логину/паролю Admin/Admin"
 
 ![image](https://github.com/user-attachments/assets/df023462-b808-47f3-b633-8a88b630bbbe)
+
 Рис.2 Авторизация администратора
