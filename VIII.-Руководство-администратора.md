@@ -34,3 +34,7 @@
 ![image](https://github.com/user-attachments/assets/df023462-b808-47f3-b633-8a88b630bbbe)
 
 Рис.2 Авторизация администратора
+
+![image](https://github.com/user-attachments/assets/bfd56a83-6eaa-4e31-8857-bc8501d7f225)
+
+Рис.3 
